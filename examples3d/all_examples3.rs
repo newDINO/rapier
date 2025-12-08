@@ -39,6 +39,7 @@ mod heightfield3;
 mod joints3;
 // mod joints3;
 mod character_controller3;
+mod debug_add_multibody_joint3;
 mod debug_chain_high_mass_ratio3;
 mod debug_cube_high_mass_ratio3;
 mod debug_disabled3;
@@ -145,6 +146,10 @@ pub fn main() {
         (
             "(Debug) multibody ang. motor pos.",
             debug_multibody_ang_motor_pos3::init_world,
+        ),
+        (
+            "(Debug) add multibody joint",
+            debug_add_multibody_joint3::init_world,
         ),
     ];
 

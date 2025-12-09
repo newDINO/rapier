@@ -45,6 +45,7 @@ mod debug_disabled3;
 mod debug_internal_edges3;
 mod debug_long_chain3;
 mod debug_multibody_ang_motor_pos3;
+mod debug_rm_multibody3;
 mod debug_sleeping_kinematic3;
 mod debug_two_cubes3;
 mod gyroscopic3;
@@ -145,6 +146,10 @@ pub fn main() {
         (
             "(Debug) multibody ang. motor pos.",
             debug_multibody_ang_motor_pos3::init_world,
+        ),
+        (
+            "(Debug) remove multibody joint",
+            debug_rm_multibody3::init_world,
         ),
     ];
 
